@@ -1,6 +1,15 @@
 {
   "episodes": [
     {
+      "id": 38,
+      "title": "המרכז של החברה הישראלית הפך לחור",
+      "guest": "",
+      "duration": "48:15",
+      "audioUrl": "https://d3ctxlq1ktw2nl.cloudfront.net/staging/2026-11-1/438103491-44100-2-c49d3468b614f.mp3",
+      "url": "https://www.youtube.com/playlist?list=PLFsmVOv76mMrIgph_mbxx_wFTRPDdecRY",
+      "publishedAt": "2026-12-01"
+    },
+    {
       "id": 37,
       "title": "פמיניסטית חרדית: הדרת הנשים מתרחבת, והמדינה אשמה",
       "guest": "עם אסתי רידר",
@@ -29,7 +38,7 @@
     },
     {
       "id": 34,
-      "title": "הבחירות – שיחת היום שאחרי",
+      "title": "היום שאחרי הבחירות: מה עצר את המפלגה החרדית החדשה?",
       "guest": "עם מיכל גלבוע אטר והרב בצלאל כהן",
       "duration": "38:43",
       "audioUrl": "https://d3ctxlq1ktw2nl.cloudfront.net/staging/2026-10-4/435837131-44100-2-eca683527fdf4.mp3",
@@ -74,7 +83,7 @@
     },
     {
       "id": 29,
-      "title": "ישראל היא המדינה המסורתית ביותר במערב",
+      "title": "חוקר דת ומדינה: למה ישראל הכי פחות חילונית במערב?",
       "guest": "עם פרופ' משה הלינגר",
       "duration": "48:43",
       "audioUrl": "https://d3ctxlq1ktw2nl.cloudfront.net/staging/2026-8-1/430946903-44100-2-8aefbe5a97129.mp3",
@@ -334,5 +343,5 @@
       "publishedAt": "2026-02-04"
     }
   ],
-  "lastUpdated": "2026-12-01T04:32:43.031Z"
+  "lastUpdated": "2026-12-02T12:19:23.902Z"
 }
