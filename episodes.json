@@ -1,6 +1,15 @@
 {
   "episodes": [
     {
+      "id": 39,
+      "title": "איך מתווכחים בלי להילחם זה בזה? רואי רביצקי",
+      "guest": "",
+      "duration": "54:29",
+      "audioUrl": "https://d3ctxlq1ktw2nl.cloudfront.net/staging/2026-11-6/438546693-44100-2-eda9eb3dbae0f8.mp3",
+      "url": "https://www.youtube.com/playlist?list=PLFsmVOv76mMrIgph_mbxx_wFTRPDdecRY",
+      "publishedAt": "2026-12-08"
+    },
+    {
       "id": 38,
       "title": "המרכז של החברה הישראלית הפך לחור",
       "guest": "",
@@ -343,5 +352,5 @@
       "publishedAt": "2026-02-04"
     }
   ],
-  "lastUpdated": "2026-12-08T03:24:38.350Z"
+  "lastUpdated": "2026-12-09T00:34:52.459Z"
 }
