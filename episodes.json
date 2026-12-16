@@ -1,6 +1,15 @@
 {
   "episodes": [
     {
+      "id": 40,
+      "title": "איפה היה הצלב האדום כשהחטופים היו בעזה? שינדי לייפר",
+      "guest": "",
+      "duration": "37:30",
+      "audioUrl": "https://d3ctxlq1ktw2nl.cloudfront.net/staging/2026-11-6/438547477-44100-2-69fd8a71e5cf78.mp3",
+      "url": "https://www.youtube.com/playlist?list=PLFsmVOv76mMrIgph_mbxx_wFTRPDdecRY",
+      "publishedAt": "2026-12-15"
+    },
+    {
       "id": 39,
       "title": "איך מתווכחים בלי להילחם זה בזה? רואי רביצקי",
       "guest": "",
@@ -352,5 +361,5 @@
       "publishedAt": "2026-02-04"
     }
   ],
-  "lastUpdated": "2026-12-15T21:23:48.875Z"
+  "lastUpdated": "2026-12-16T13:18:03.359Z"
 }
