@@ -1,6 +1,15 @@
 {
   "episodes": [
     {
+      "id": 41,
+      "title": "אנחנו לא באמת בוחרים את חברי הכנסת שלנו",
+      "guest": "עם דני רובין",
+      "duration": "41:20",
+      "audioUrl": "https://d3ctxlq1ktw2nl.cloudfront.net/staging/2026-11-10/438960573-44100-2-ced5b059e11548.mp3",
+      "url": "https://www.youtube.com/playlist?list=PLFsmVOv76mMrIgph_mbxx_wFTRPDdecRY",
+      "publishedAt": "2026-12-22"
+    },
+    {
       "id": 40,
       "title": "איפה היה הצלב האדום כשהחטופים היו בעזה? שינדי לייפר",
       "guest": "",
@@ -361,5 +370,5 @@
       "publishedAt": "2026-02-04"
     }
   ],
-  "lastUpdated": "2026-12-22T08:38:06.980Z"
+  "lastUpdated": "2026-12-22T20:16:53.298Z"
 }
