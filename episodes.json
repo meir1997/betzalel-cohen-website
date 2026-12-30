@@ -1,6 +1,15 @@
 {
   "episodes": [
     {
+      "id": 42,
+      "title": "מדוע עולם הישיבות חדל להעריך עילויים",
+      "guest": "עם מנחם נאבת",
+      "duration": "43:46",
+      "audioUrl": "https://d3ctxlq1ktw2nl.cloudfront.net/staging/2026-11-24/440401424-44100-2-05ddc2d0adeee8.mp3",
+      "url": "https://www.youtube.com/playlist?list=PLFsmVOv76mMrIgph_mbxx_wFTRPDdecRY",
+      "publishedAt": "2026-12-30"
+    },
+    {
       "id": 41,
       "title": "אנחנו לא באמת בוחרים את חברי הכנסת שלנו",
       "guest": "עם דני רובין",
@@ -370,5 +379,5 @@
       "publishedAt": "2026-02-04"
     }
   ],
-  "lastUpdated": "2026-12-29T21:06:11.672Z"
+  "lastUpdated": "2026-12-30T09:07:06.322Z"
 }
